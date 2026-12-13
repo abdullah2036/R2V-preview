@@ -1,0 +1,31 @@
+{
+  "name": "reject2value-preview",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reject2Value Preview — a simulation of the platform with sample data, no account needed",
+  "scripts": {
+    "predev": "node scripts/preview-assets.mjs && tsx scripts/preview-demo.ts",
+    "dev": "next dev",
+    "prebuild": "node scripts/preview-assets.mjs && tsx scripts/preview-demo.ts",
+    "build": "next build",
+    "start": "next start"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "bcryptjs": "^3.0.3",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

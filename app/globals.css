@@ -1,0 +1,4 @@
+html, body { margin: 0; padding: 0; }
+body { background: #F3F7FD; -webkit-font-smoothing: antialiased; }
+.rv-lang-m { display: none !important; }
+@media (max-width: 760px) { .rv-lang-m { display: inline-flex !important; } }
